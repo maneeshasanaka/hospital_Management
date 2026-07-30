@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Ray Booking Slots</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Custom styling for the page */
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            max-width: 800px;
+            margin-top: 50px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .form-label {
+            font-weight: bold;
+        }
+        .btn-primary {
+            width: 100%;
+        }
+        .scrollable-dropdown {
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        .header {
+            background-color: #1e3d58;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1>X-Ray Booking</h1>
+        <p>Choose your desired time slot and book your X-Ray appointment</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <form>
+            <!-- X-Ray Type Selection -->
+            <div class="mb-3">
+                <label for="xrayType" class="form-label">Select X-Ray Type:</label>
+                <select id="xrayType" class="form-select" required>
+                    <option value="">Choose...</option>
+                    <option value="chest">Chest X-Ray</option>
+                    <option value="dental">Dental X-Ray</option>
+                    <option value="ct">CT Scan</option>
+                    <option value="mri">MRI</option>
+                </select>
+            </div>
+
+            <!-- Slot Date Selection -->
+            <div class="mb-3">
+                <label for="date" class="form-label">Select Date:</label>
+                <input type="date" id="date" class="form-control" required>
+            </div>
+
+            <!-- Time Slot Selection -->
+            <div class="mb-3">
+                <label for="timeSlot" class="form-label">Select Time Slot:</label>
+                <select id="timeSlot" class="form-select " required>
+                    <option value="9:00 AM - 9:15 AM">9:00 AM - 9:15 AM</option>
+                    <option value="9:15 AM - 9:30 AM">9:15 AM - 9:30 AM</option>
+                    <option value="9:30 AM - 9:45 AM">9:30 AM - 9:45 AM</option>
+                    <option value="9:45 AM - 10:00 AM">9:45 AM - 10:00 AM</option>
+                    <option value="10:00 AM - 10:15 AM">10:00 AM - 10:15 AM</option>
+                    <option value="10:15 AM - 10:30 AM">10:15 AM - 10:30 AM</option>
+                    <option value="10:30 AM - 10:45 AM">10:30 AM - 10:45 AM</option>
+                    <option value="10:45 AM - 11:00 AM">10:45 AM - 11:00 AM</option>
+                    <option value="11:00 AM - 11:15 AM">11:00 AM - 11:15 AM</option>
+                    <option value="11:15 AM - 11:30 AM">11:15 AM - 11:30 AM</option>
+                    <option value="11:30 AM - 11:45 AM">11:30 AM - 11:45 AM</option>
+                    <option value="11:45 AM - 12:00 PM">11:45 AM - 12:00 PM</option>
+                    <option value="12:00 PM - 12:15 PM">12:00 PM - 12:15 PM</option>
+                    <option value="12:15 PM - 12:30 PM">12:15 PM - 12:30 PM</option>
+                    <option value="12:30 PM - 12:45 PM">12:30 PM - 12:45 PM</option>
+                    <option value="12:45 PM - 1:00 PM">12:45 PM - 1:00 PM</option>
+                    <option value="1:00 PM - 1:15 PM">1:00 PM - 1:15 PM</option>
+                    <option value="1:15 PM - 1:30 PM">1:15 PM - 1:30 PM</option>
+                    <option value="1:30 PM - 1:45 PM">1:30 PM - 1:45 PM</option>
+                    <option value="1:45 PM - 2:00 PM">1:45 PM - 2:00 PM</option>
+                    <option value="2:00 PM - 2:15 PM">2:00 PM - 2:15 PM</option>
+                    <option value="2:15 PM - 2:30 PM">2:15 PM - 2:30 PM</option>
+                    <option value="2:30 PM - 2:45 PM">2:30 PM - 2:45 PM</option>
+                    <option value="2:45 PM - 3:00 PM">2:45 PM - 3:00 PM</option>
+                    <option value="3:00 PM - 3:15 PM">3:00 PM - 3:15 PM</option>
+                    <option value="3:15 PM - 3:30 PM">3:15 PM - 3:30 PM</option>
+                    <option value="3:30 PM - 3:45 PM">3:30 PM - 3:45 PM</option>
+                    <option value="3:45 PM - 4:00 PM">3:45 PM - 4:00 PM</option>
+                    <option value="4:00 PM - 4:15 PM">4:00 PM - 4:15 PM</option>
+                    <option value="4:15 PM - 4:30 PM">4:15 PM - 4:30 PM</option>
+                    <option value="4:30 PM - 4:45 PM">4:30 PM - 4:45 PM</option>
+                    <option value="4:45 PM - 5:00 PM">4:45 PM - 5:00 PM</option>
+                </select>
+            </div>
+
+            <!-- Patient Name -->
+            <div class="mb-3">
+                <label for="patientName" class="form-label">Patient Name:</label>
+                <input type="text" id="patientName" class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary">Book Slot</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Bootstrap JS & JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

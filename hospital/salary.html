@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors & Staff Salary Management - Hospital Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .header {
+            background-color: #1e3d58;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            margin-top: 20px;
+        }
+        .card {
+            margin: 10px 0;
+        }
+        footer {
+            background-color: #1e3d58;
+            color: white;
+        }
+        .salary-form label {
+            font-size: 16px;
+        }
+        .table th, .table td {
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Doctors & Staff Salary Management</h1>
+        <p>Manage and track the salaries of doctors and staff</p>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <!-- Add Salary Form -->
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Add New Salary Record</h5>
+                        <form class="salary-form">
+                            <div class="mb-3">
+                                <label for="staffName" class="form-label">Staff Name</label>
+                                <input type="text" class="form-control" id="staffName" placeholder="Enter Staff Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="role" class="form-label">Role</label>
+                                <!-- Dropdown for Role -->
+                                <select class="form-control" id="role" required>
+                                    <option value="" disabled selected>Select Role</option>
+                                    <option value="Doctor">Doctor</option>
+                                    <option value="Junior Doctor">Junior Doctor</option>
+                                    <option value="Nurse">Nurse</option>
+                                    <option value="Staff">Staff</option>
+                                    <option value="Driver">Driver</option>
+                                    <option value="Home Service">Room Service</option>
+                                    <option value="Reception">Reception</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="salaryAmount" class="form-label">Salary Amount</label>
+                                <input type="number" class="form-control" id="salaryAmount" placeholder="Enter Salary Amount" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="paymentDate" class="form-label">Payment Date</label>
+                                <input type="date" class="form-control" id="paymentDate" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Add Salary Record</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Salary Records Table -->
+        <div class="row mt-4">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Salary Records</h5>
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Staff Name</th>
+                                    <th>Role</th>
+                                    <th>Salary Amount</th>
+                                    <th>Payment Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Example salary record -->
+                                <tr>
+                                    <td>Dr. John Doe</td>
+                                    <td>Doctor</td>
+                                    <td>$5000</td>
+                                    <td>2025-01-25</td>
+                                    <td>
+                                        <a href="edit-salary.html" class="btn btn-warning btn-sm">Edit</a> |
+                                        <a href="delete-salary.html" class="btn btn-danger btn-sm">Delete</a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Jane Smith</td>
+                                    <td>Staff</td>
+                                    <td>$2000</td>
+                                    <td>2025-01-25</td>
+                                    <td>
+                                        <a href="edit-salary.html" class="btn btn-warning btn-sm">Edit</a> |
+                                        <a href="delete-salary.html" class="btn btn-danger btn-sm">Delete</a>
+                                    </td>
+                                </tr>
+                                <!-- Add more salary records here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Logout Button -->
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-4 text-center">
+                <a href="logout.html" class="btn btn-secondary w-100">Logout</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 Hospital Management System | All rights reserved.</p>
+        <p>Designed by [Your Name]</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
